@@ -1,8 +1,16 @@
+<svelte:head>
+  <title>sharki22.github.io</title>
+</svelte:head>
+
 <h1>Welcome in</h1>
 
 <button id="Counter" onclick={inc}>count is {count}</button>
 
-<button id="Counter" onclick={doublee}>count is {count}</button>
+
+
+
+
+
 <script>
 let count=$state(0);
 
@@ -12,8 +20,4 @@ function inc() {
 }
 
 
-function doublee() {
-  count*=2;
-}
 </script>
-
